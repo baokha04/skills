@@ -1,10 +1,10 @@
 ---
 name: concise-planning
-description: "Use when a user asks for a plan for a coding task, to generate a clear, actionable, and atomic checklist."
+description: 'Use when a user asks for a plan for a coding task, to generate a clear, actionable, and atomic checklist.'
 category: process-methodology
 risk: unknown
 source: community
-date_added: "2026-02-27"
+date_added: '2026-02-27'
 ---
 
 # Concise Planning
@@ -39,7 +39,7 @@ Use the following structure:
 ```markdown
 # Plan
 
-<High-level approach>
+High-level approach
 
 ## Scope
 
@@ -48,15 +48,15 @@ Use the following structure:
 
 ## Action Items
 
-[ ] <Step 1: Discovery>
-[ ] <Step 2: Implementation>
-[ ] <Step 3: Implementation>
-[ ] <Step 4: Validation/Testing>
-[ ] <Step 5: Rollout/Commit>
+[ ] Step 1: Discovery
+[ ] Step 2: Implementation
+[ ] Step 3: Implementation
+[ ] Step 4: Validation/Testing
+[ ] Step 5: Rollout/Commit
 
 ## Open Questions
 
-- <Question 1 (max 3)>
+- Question 1 (max 3)
 ```
 
 ## Checklist Guidelines
@@ -66,4 +66,5 @@ Use the following structure:
 - **Concrete**: Name specific files or modules when possible.
 
 ## When to Use
+
 This skill is applicable to execute the workflow or actions described in the overview.

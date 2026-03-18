@@ -1,6 +1,0 @@
-# Context Agent — Zero external dependencies
-# Uses only Python stdlib:
-# - json, sqlite3, pathlib, dataclasses
-# - argparse, datetime, re, shutil, sys
-#
-# No pip install required.
